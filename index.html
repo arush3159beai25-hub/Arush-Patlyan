@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light box animation</title>
+    <style>
+        body{
+            text-align: center;
+        }
+        a img{
+            height: 40vh;
+            width:20vw;
+            transition: transform 0.3s ease;
+        }
+        a img:hover{
+            transform: scale(1.1);
+        }
+        .lightbox{
+            background-color: rgba(0,0,0,0.8);
+            height: 100vh;
+            width: 100vw;
+            position: absolute;
+            top:0;
+            left:0;
+            opacity:0;
+            pointer-events: none;
+            transition: opacity 0.8s ease;
+
+        }
+        .lightbox:target{
+            opacity:1;
+            pointer-events: auto;
+        }
+        .close{
+            height: 100%;
+            width: 100%;
+            position: absolute;
+            top:0;
+            left:0;
+        }
+    </style>
+</head>
+<body>
+
+
+
+    <div class="lightbox" id="img1">
+        <a href="#" class="close"></a>
+        <img src="instagram_2626270.png" alt="insta">
+    </div>
+    <div class="lightbox" id="img2">
+        <a href="#" class="close"></a>
+        <img src="facebook_2626269.png" alt="fb">
+    </div><div class="lightbox" id="img3">
+        <a href="#" class="close"></a>
+        <img src="twitter_3670211.png" alt="twitter">
+    </div>
+
+   
+</body>
+</html> 
